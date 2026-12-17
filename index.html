@@ -1,0 +1,692 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Professional Resume - Md Shafaat</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e7eb;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202a35;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+}
+
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 25px auto;
+    padding: 16mm 17mm;
+    background: #ffffff;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+/* HEADER */
+
+header {
+    border-bottom: 2.5px solid #24364b;
+    padding-bottom: 16px;
+    margin-bottom: 22px;
+}
+
+.name {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #172b45;
+    text-transform: uppercase;
+}
+
+.title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #526477;
+    letter-spacing: 1.5px;
+    margin-top: 5px;
+    text-transform: uppercase;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    margin-top: 13px;
+    font-size: 12.5px;
+    color: #364152;
+}
+
+.contact a {
+    color: #243f60;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact a:hover {
+    color: #2563eb;
+}
+
+.sep {
+    color: #a0a8b3;
+}
+
+/* SECTIONS */
+
+section {
+    margin-bottom: 19px;
+}
+
+.section-title {
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #172b45;
+    text-transform: uppercase;
+    border-bottom: 1.5px solid #9aa8b8;
+    padding-bottom: 5px;
+    margin-bottom: 11px;
+}
+
+/* OBJECTIVE */
+
+.objective {
+    font-size: 13px;
+    line-height: 1.75;
+    color: #374151;
+    text-align: justify;
+}
+
+/* EDUCATION */
+
+.edu-row {
+    margin-bottom: 12px;
+}
+
+.edu-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.edu-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #202a35;
+}
+
+.edu-date {
+    font-size: 12px;
+    color: #667085;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.edu-sub {
+    font-size: 12.5px;
+    color: #526477;
+    font-style: italic;
+    margin-top: 2px;
+}
+
+.edu-note {
+    font-size: 12.5px;
+    color: #374151;
+    margin-top: 4px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px 22px;
+}
+
+.skill-row {
+    font-size: 12.5px;
+    line-height: 1.6;
+}
+
+.skill-row strong {
+    color: #172b45;
+    font-weight: 700;
+}
+
+.skill-row span {
+    color: #374151;
+}
+
+/* PROJECTS */
+
+.entry {
+    margin-bottom: 15px;
+}
+
+.entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.entry-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #202a35;
+}
+
+.entry-sub {
+    font-size: 12px;
+    color: #526477;
+    margin-top: 2px;
+}
+
+.entry-date {
+    font-size: 12px;
+    font-weight: 600;
+    color: #667085;
+    white-space: nowrap;
+}
+
+.tech-tag {
+    font-weight: 700;
+    color: #243f60;
+}
+
+.entry ul {
+    margin-top: 6px;
+    padding-left: 20px;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: #374151;
+}
+
+.entry li {
+    margin-bottom: 3px;
+}
+
+/* CERTIFICATIONS */
+
+.extra-list {
+    padding-left: 20px;
+    font-size: 12.5px;
+    line-height: 1.8;
+    color: #374151;
+}
+
+.extra-list li {
+    margin-bottom: 7px;
+    padding-left: 3px;
+}
+
+.certificate-link {
+    color: #243f60;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.certificate-link:hover {
+    color: #2563eb;
+}
+
+/* PRINT */
+
+@media print {
+    body {
+        background: #ffffff;
+    }
+
+    .page {
+        margin: 0;
+        width: 100%;
+        min-height: auto;
+        box-shadow: none;
+        padding: 13mm 14mm;
+    }
+
+    .certificate-link {
+        color: #243f60;
+    }
+}
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+/* MOBILE PREVIEW */
+
+@media screen and (max-width: 800px) {
+    .page {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 25px 20px;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+    }
+
+    .name {
+        font-size: 29px;
+    }
+
+    .edu-head,
+    .entry-head {
+        align-items: flex-start;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="name">Md Shafaat</div>
+
+    <div class="title">
+        Computer Science Student | Aspiring Cyber Security Engineer
+    </div>
+
+    <div class="contact">
+
+        <span>mdshafaat129@gmail.com</span>
+
+        <span class="sep">|</span>
+
+        <span>+91 9128455054</span>
+
+        <span class="sep">|</span>
+
+        <span>Patna, India</span>
+
+        <span class="sep">|</span>
+
+        <a href="https://shafaatansari.github.io/my-portfolio/"
+        target="_blank">Portfolio</a>
+
+    </div>
+
+    <div class="contact">
+
+        <a href="https://github.com/"
+        target="_blank">GitHub Profile</a>
+
+    </div>
+
+</header>
+
+
+<!-- OBJECTIVE -->
+
+<section>
+
+    <div class="section-title">Professional Objective</div>
+
+    <div class="objective">
+
+        Computer Science student seeking an opportunity to develop
+        practical skills in cybersecurity and information security.
+        Familiar with Linux, networking fundamentals, and
+        CTF-style problem-solving. Passionate about identifying
+        security challenges, learning new technologies, and
+        contributing to a secure digital environment.
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section>
+
+    <div class="section-title">Education</div>
+
+    <div class="edu-row">
+
+        <div class="edu-head">
+
+            <span class="edu-title">
+                Pursuing B.Tech in Computer Science &amp; Engineering
+            </span>
+
+            <span class="edu-date">2023 – 2027</span>
+
+        </div>
+
+        <div class="edu-sub">
+            INTEGRAL UNIVERSITY — LUCKNOW
+        </div>
+
+        <div class="edu-note">
+            CGPA: 8.05 / 10 | 
+        </div>
+
+    </div>
+
+
+    <div class="edu-row">
+
+        <div class="edu-head">
+
+            <span class="edu-title">
+                Higher Secondary — Class XII
+            </span>
+
+            <span class="edu-date">2021</span>
+
+        </div>
+
+        <div class="edu-sub">
+            Park Mount Secondary School — CBSE
+        </div>
+
+        <div class="edu-note">
+            Percentage: 69%
+        </div>
+        
+    </div>  
+
+        
+    <div class="edu-row">
+
+        <div class="edu-head">
+
+            <span class="edu-title">
+                Matriculation  — Class X
+            </span>
+
+            <span class="edu-date">2019</span>
+
+        </div>
+
+        <div class="edu-sub">
+            St. Karen's Secondary School — CBSE
+        </div>
+
+        <div class="edu-note">
+            Percentage: 82%
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section>
+
+    <div class="section-title">Technical Skills</div>
+
+    <div class="skills">
+
+        <div class="skill-row">
+            <strong>Programming:</strong>
+            <span>Python, C++, JavaScript</span>
+        </div>
+
+        <div class="skill-row">
+            <strong>Web Technologies:</strong>
+            <span>HTML, CSS</span>
+        </div>
+
+        <div class="skill-row">
+            <strong>Databases:</strong>
+            <span>MySQL, MongoDB, SQLite</span>
+        </div>
+
+        <div class="skill-row">
+            <strong>Operating Systems:</strong>
+            <span>Linux Basics</span>
+        </div>
+
+        <div class="skill-row">
+            <strong>Other:</strong>
+            <span>Bash Scripting, Git</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section>
+
+    <div class="section-title">Projects</div>
+
+
+    <!-- PROJECT 1 -->
+
+    <div class="entry">
+
+        <div class="entry-head">
+
+            <div>
+
+                <div class="entry-title">
+                    My Portfolio
+                </div>
+
+                <div class="entry-sub">
+                    <span class="tech-tag">Link:</span>
+
+                    <a href="https://shafaatansari.github.io/my-portfolio/"
+                    target="_blank">
+                    shafaatansari.github.io/my-portfolio/
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="entry-date">2027</div>
+
+        </div>
+
+        <ul>
+
+            <li>
+                Developed a personal portfolio showcasing
+                technical skills, projects, achievements,
+                and professional development.
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- PROJECT 2 -->
+
+    <div class="entry">
+
+        <div class="entry-head">
+
+            <div>
+
+                <div class="entry-title">
+                    Cyber Sentinel
+                </div>
+
+                <div class="entry-sub">
+                    <span class="tech-tag">Technologies:</span>
+                    Python, HTML, Git
+                </div>
+
+            </div>
+
+            <div class="entry-date">2026</div>
+
+        </div>
+
+        <ul>
+
+            <li>
+                Developed a cybersecurity-focused project
+                aimed at identifying potential cyber threats,
+                monitoring suspicious activities, and
+                promoting secure online practices.
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- PROJECT 3 -->
+
+    <div class="entry">
+
+        <div class="entry-head">
+
+            <div>
+
+                <div class="entry-title">
+                    Anti-Nuke Discord Bot
+                </div>
+
+                <div class="entry-sub">
+                    <span class="tech-tag">Technologies:</span>
+                    HTML, CSS, JavaScript, SQLite
+                </div>
+
+            </div>
+
+            <div class="entry-date">2026</div>
+
+        </div>
+
+        <ul>
+
+            <li>
+                Developed a Discord security and moderation
+                bot designed to protect servers against
+                unauthorized administrative actions,
+                suspicious activities, and destructive changes.
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+
+<section>
+
+    <div class="section-title">
+        Certifications &amp; Achievements
+    </div>
+
+    <ul class="extra-list">
+
+        <li>
+
+            <a class="certificate-link"
+            href="https://drive.google.com/file/d/1p3nYQNnsOSfRycGr5cvRqazNBSG8kFar/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                Certificate 1 — View Certificate
+
+            </a>
+
+            — C-DAC Patna, Bihar (2026)
+
+        </li>
+
+
+        <li>
+
+            <a class="certificate-link"
+            href="https://drive.google.com/file/d/17dnuoKb_3ffwkjRwDR-pr71KbiDlzhrr/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                Certificate 2 — View Certificate
+
+            </a>
+
+            — Etrain-India (2025)
+
+        </li>
+
+
+        <li>
+
+            <a class="certificate-link"
+            href="https://drive.google.com/file/d/10Cd2T6rjRhxy7OyoaY6vPMiDDh4_2NIC/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                Certificate 3 — View Certificate
+
+            </a>
+
+            — The Computer Institute (2021)
+
+        </li>
+
+
+        <li>
+
+            <a class="certificate-link"
+            href="https://drive.google.com/file/d/18BgcPHdfFybZwNtd1WQZsuS7xYOO7P4a/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                Certificate 4 — View Certificate
+
+            </a>
+
+            — The Computer Institute (2021)
+
+        </li>
+
+
+        <li>
+
+            <a class="certificate-link"
+            href="https://drive.google.com/file/d/1VxPciBh7SzVg_8zg52hKs9XvZ05hDNrw/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                Certificate 5 — View Certificate
+
+            </a>
+
+            — The Computer Institute (2022)
+
+        </li>
+
+    </ul>
+
+</section>
+
+</div>
+
+</body>
+</html>
